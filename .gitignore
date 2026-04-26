@@ -1,0 +1,25 @@
+# Зависимости
+node_modules/
+.pnp
+.pnp.js
+
+# Сборка
+dist/
+build/
+node_modules/
+dist/
+
+# Изображения и видео (добавь эти строки)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.svg
+*.mp4
+*.webm
+
+# Логи и конфиги редактора
+*.log
+.vscode/
+.idea/
+.DS_Store
